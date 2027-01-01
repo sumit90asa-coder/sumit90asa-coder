@@ -1,1365 +1,179 @@
-
-<svg
-    xmlns="http://www.w3.org/2000/svg"
-    width="980"
-    height="620"
-    viewBox="0 0 980 620"
->
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-label="Sumit Soni — Full Stack Developer profile card">
 <style>
-
-    .mono {
-        font-family:
-            "SFMono-Regular",
-            Consolas,
-            "Liberation Mono",
-            Menlo,
-            monospace;
-    }
-
-    .ascii {
-        fill: #bc8cff;
-        font-size: 7px;
-    }
-
-    .label {
-        fill: #3fb950;
-        font-size: 12px;
-        font-weight: bold;
-    }
-
-    .value {
-        fill: #c9d1d9;
-        font-size: 12px;
-    }
-
-    .section {
-        fill: #58a6ff;
-        font-size: 12px;
-        font-weight: bold;
-    }
-
-    .name {
-        fill: #58a6ff;
-        font-size: 14px;
-        font-weight: bold;
-    }
-
-    .muted {
-        fill: #8b949e;
-        font-size: 11px;
-    }
-
-    .prompt {
-        fill: #c9d1d9;
-        font-size: 12px;
-    }
-
-    .cursor {
-
-        fill: #3fb950;
-
-        animation:
-            blink
-            1s
-            step-end
-            infinite;
-
-    }
-
-    @keyframes blink {
-
-        50% {
-            opacity: 0;
-        }
-
-    }
-
+  .mono {
+    font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace;
+  }
+  .ascii {
+    fill: #e6edf3;
+    font-size: 7.67px;
+  }
+  .title {
+    fill: #8b949e;
+    font-size: 13px;
+  }
+  .prompt {
+    fill: #e6edf3;
+    font-size: 14px;
+  }
+  .name {
+    fill: #58a6ff;
+    font-size: 20.0px;
+    font-weight: 700;
+  }
+  .section {
+    fill: #58a6ff;
+    font-size: 14.7px;
+    font-weight: 700;
+  }
+  .label {
+    fill: #3fb950;
+    font-size: 14.2px;
+    font-weight: 700;
+  }
+  .value {
+    fill: #e6edf3;
+    font-size: 14.2px;
+  }
+  .value-amber {
+    fill: #d29922;
+    font-size: 14.2px;
+  }
+  .value-blue {
+    fill: #58a6ff;
+    font-size: 14.2px;
+  }
+  .footer-text {
+    fill: #e6edf3;
+    font-size: 13.5px;
+  }
+  .footer-muted {
+    fill: #8b949e;
+    font-size: 12.5px;
+  }
+  .cursor {
+    fill: #3fb950;
+  }
 </style>
 
-
-<rect
-    x="1"
-    y="1"
-    width="978"
-    height="618"
-    rx="12"
-
-    fill="#0d1117"
-
-    stroke="#30363d"
-
-    stroke-width="2"
-/>
-
-
-<path
-
-    d="
-        M 13 1
-        H 967
-
-        A 12 12 0 0 1
-        979 13
-
-        V 42
-
-        H 1
-
-        V 13
-
-        A 12 12 0 0 1
-        13 1
-    "
-
-    fill="#161b22"
-/>
-
-
-<line
-
-    x1="1"
-
-    y1="42"
-
-    x2="979"
-
-    y2="42"
-
-    stroke="#30363d"
-/>
-
-
-<circle
-    cx="22"
-    cy="21"
-    r="6"
-    fill="#ff5f56"
-/>
-
-<circle
-    cx="42"
-    cy="21"
-    r="6"
-    fill="#ffbd2e"
-/>
-
-<circle
-    cx="62"
-    cy="21"
-    r="6"
-    fill="#27c93f"
-/>
-
-
-<text
-
-    x="490.0"
-
-    y="26"
-
-    text-anchor="middle"
-
-    class="mono muted"
-
->
-
-    sumit90asa-coder — zsh — 90×26
-
-</text>
-
-
-<text
-
-    x="30"
-
-    y="72"
-
-    class="mono prompt"
-
->
-
-    <tspan
-
-        fill="#3fb950"
-
-        font-weight="bold"
-
-    >
-
-        ➜
-
-    </tspan>
-
-
-    <tspan
-
-        fill="#58a6ff"
-
-    >
-
-        ~
-
-    </tspan>
-
-
-    <tspan>
-
-        neofetch --profile
-
-    </tspan>
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="105.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                                      +=+==+*
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="113.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                                 ==+===##*+*+###
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="122.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                              +====***##%#***%++*
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="130.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                             --##%##*#*++***++**#**
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="139.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                            --*#%%@@%##**##++*++*##*
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="147.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                           *++%%@@*+*%@#####***+****#
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="156.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                             @+--.   .=*%%%%#**##***#*
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="164.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                             +..::----=-=--+##**#*****
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="173.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                             -.:::..:::----=*%%##%####
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="181.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                              .-::-==-=======*@@#=+*%%
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="190.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                               %=-@@@#%%*==-:-@%+=:.*
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="198.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                              +:  -=-.::..-==*%=+#::+
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="207.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                               :++=*.  :--+**#*=:..=
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="215.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                             ..-+++==--=++++****=+
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="224.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                              -*-=+*%+==+++++**++*
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="232.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                              =::-++---+***+*#*==
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="241.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                               -.::--=*****###+=+:
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="249.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                                =##%###*+**#*+===##
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="258.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                                 #%-+********=====@%
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="266.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                                *#@. ++=++++===++=*#**
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="275.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                            +++=%@=:.:-==+===++==+##***+*
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="283.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                        ++=+*+*%@= =**===+++##+=-+%**#*++++*
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="292.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                    ++++=+**==@@+   :**###*%%*=:.*###*+*****+++
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="300.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                   :=#+:*%+++%@*  .   ..::..    .%*#*=+++**++***++
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="309.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                 -:-#*:+@*=@@%%*  : .....  ..  .*@%#*+++=*++++++**++
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="317.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-                -:-*#-=@%-++#%%+ .-. .:..::. . *@%%%%%%%%##*++-+#+*#++
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="326.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-               +=-+#--##-=+***@=:::: ....:  : =@#*%#**=**+**++=*#-*#+=#=
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="334.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-               **=*=-#*-=+#*+%%::. -....- :- .@@++%**+=+#++*++=%+-*%=*##
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="343.0"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-              +***+-**-=+*#+#@+:.  :::..:-:  #@*-+%***+=*#*==++%==%*=%=#*
-
-</text>
-
-
-<text
-
-    x="35"
-
-    y="351.5"
-
-    class="mono ascii"
-
-    xml:space="preserve"
-
->
-
-              #+=@==+==++#*=%%:.  ..:- :-.  +@%=-#%*++*=+#*==+*@++%-##=#*
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="100"
-
-    class="mono name"
-
->
-
-sumit soni
-
-</text>
-
-
-<line
-
-    x1="500"
-
-    y1="115"
-
-    x2="940"
-
-    y2="115"
-
-    stroke="#30363d"
-
-/>
-
-
-<text
-
-    x="500"
-
-    y="140"
-
-    class="mono label"
-
->
-
-Role
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="140"
-
-    class="mono value"
-
-    fill="#c9d1d9"
-
->
-
-Full Stack Developer
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="159"
-
-    class="mono label"
-
->
-
-Edu
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="159"
-
-    class="mono value"
-
-    fill="#c9d1d9"
-
->
-
-B.Sc. Information Technology · Mumbai
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="178"
-
-    class="mono label"
-
->
-
-Focus
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="178"
-
-    class="mono value"
-
-    fill="#58a6ff"
-
->
-
-Backend Engineering · Full Stack · AI
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="207"
-
-    class="mono section"
-
->
-
-~/stack
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="232"
-
-    class="mono label"
-
->
-
-Lang
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="232"
-
-    class="mono value"
-
-    fill="#c9d1d9"
-
->
-
-Python · JavaScript · SQL
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="251"
-
-    class="mono label"
-
->
-
-Backend
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="251"
-
-    class="mono value"
-
-    fill="#c9d1d9"
-
->
-
-Django · DRF · Flask · REST APIs
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="270"
-
-    class="mono label"
-
->
-
-Frontend
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="270"
-
-    class="mono value"
-
-    fill="#c9d1d9"
-
->
-
-React · Vite · Tailwind CSS
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="289"
-
-    class="mono label"
-
->
-
-Data
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="289"
-
-    class="mono value"
-
-    fill="#c9d1d9"
-
->
-
-PostgreSQL · MySQL · Redis
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="308"
-
-    class="mono label"
-
->
-
-Tools
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="308"
-
-    class="mono value"
-
-    fill="#c9d1d9"
-
->
-
-Docker · Git · GitHub · Vercel
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="337"
-
-    class="mono section"
-
->
-
-~/projects
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="362"
-
-    class="mono label"
-
->
-
-SecureMail
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="362"
-
-    class="mono value"
-
-    fill="#d29922"
-
->
-
-Privacy-first web + mobile mail platform
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="381"
-
-    class="mono label"
-
->
-
-CareConnect
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="381"
-
-    class="mono value"
-
-    fill="#d29922"
-
->
-
-Healthcare and wellness technology platform
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="400"
-
-    class="mono label"
-
->
-
-CryptoEvo
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="400"
-
-    class="mono value"
-
-    fill="#d29922"
-
->
-
-Interactive cryptography learning platform
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="429"
-
-    class="mono section"
-
->
-
-~/highlights
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="454"
-
-    class="mono label"
-
->
-
-Build
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="454"
-
-    class="mono value"
-
-    fill="#c9d1d9"
-
->
-
-Full-stack web and mobile product experiences
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="473"
-
-    class="mono label"
-
->
-
-Explore
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="473"
-
-    class="mono value"
-
-    fill="#58a6ff"
-
->
-
-AI integrations · scalable APIs · open source
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="502"
-
-    class="mono section"
-
->
-
-~/reach
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="527"
-
-    class="mono label"
-
->
-
-GitHub
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="527"
-
-    class="mono value"
-
-    fill="#58a6ff"
-
->
-
-github.com/sumit90asa-coder
-
-</text>
-
-
-<text
-
-    x="500"
-
-    y="546"
-
-    class="mono label"
-
->
-
-LinkedIn
-
-</text>
-
-
-<text
-
-    x="600"
-
-    y="546"
-
-    class="mono value"
-
-    fill="#58a6ff"
-
->
-
-linkedin.com/in/sumit-soni-dev
-
-</text>
-
-
-<text
-
-    x="30"
-
-    y="590"
-
-    class="mono prompt"
-
->
-
-    <tspan
-
-        fill="#3fb950"
-
-        font-weight="bold"
-
-    >
-
-        ➜
-
-    </tspan>
-
-
-    <tspan
-
-        fill="#58a6ff"
-
-    >
-
-        ~
-
-    </tspan>
-
-
-    <tspan>
-
-        open to internships / collaborations
-
-    </tspan>
-
-
-    <tspan
-
-        class="cursor"
-
-    >
-
-        █
-
-    </tspan>
-
-</text>
-
-
-<text
-
-    x="940"
-
-    y="590"
-
-    text-anchor="end"
-
-    class="mono muted"
-
->
-
-last updated 16 Jul 2026
-
-</text>
-
+<!-- Window frame -->
+<rect x="1" y="1" width="1118" height="662" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+
+<!-- Terminal top bar -->
+<path d="M 13 1 H 1107 A 12 12 0 0 1 1119 13 V 44 H 1 V 13 A 12 12 0 0 1 13 1 Z" fill="#161b22"/>
+<line x1="1" y1="44" x2="1119" y2="44" stroke="#30363d" stroke-width="1"/>
+
+<!-- macOS traffic lights -->
+<circle cx="24" cy="22" r="6.5" fill="#ff5f56"/>
+<circle cx="46" cy="22" r="6.5" fill="#ffbd2e"/>
+<circle cx="68" cy="22" r="6.5" fill="#27c93f"/>
+
+<!-- Window title -->
+<text x="560" y="26.5" text-anchor="middle" class="mono title">sumit90asa-coder — zsh</text>
+
+<!-- Top command prompt -->
+<text x="24" y="69" class="mono prompt" xml:space="preserve"><tspan fill="#3fb950" font-weight="700">➜</tspan> <tspan fill="#58a6ff">~</tspan> neofetch --profile</text>
+
+<!-- Subtle vertical divider between portrait and info -->
+<line x1="506.0" y1="88.0" x2="506.0" y2="606.5" stroke="#21262d" stroke-width="1"/>
+
+<!-- ASCII Portrait (100x54) -->
+<g aria-label="ASCII portrait of Sumit Soni">
+  <text x="24" y="115.03" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                               -***=-+++=--                                         </text>
+  <text x="24" y="123.86" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                          -+****#*+######*+=-:.                                     </text>
+  <text x="24" y="132.69" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                     =**=+##**##*=--=:-*#==++=--::                                  </text>
+  <text x="24" y="141.52" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                  -==*#*=+*=:=*+-::-::-+::+*+-:----:                                </text>
+  <text x="24" y="150.36" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                               .-+**++*#=--=+*=::-:..::::=++--:-====::                              </text>
+  <text x="24" y="159.19" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                             -*+==*=+-=+:-*+:.:=====--+**==-..:+++==--=:                            </text>
+  <text x="24" y="168.02" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                            -+**+=---..::::.:::::====----::=++===------::                           </text>
+  <text x="24" y="176.85" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                            +*+=-:..:......:::-=++==--:-==+**+=---::::::::                          </text>
+  <text x="24" y="185.68" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                           =+++=-.........:--=-:..:::::---=*+-=+===--::--::                         </text>
+  <text x="24" y="194.52" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                          -*+=-----::....::::...:-==-:...-=---:-=++=-.::----                        </text>
+  <text x="24" y="203.35" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                          -+++=--::::::--=====--====--:.....-===--=--==----::                       </text>
+  <text x="24" y="212.18" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                           ===-------=+*##***++==---:.....::-=-:------::-:::::                      </text>
+  <text x="24" y="221.01" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                            -::=++***#%@@@@@%#**+++=-:...::::::::::.::-::---::                      </text>
+  <text x="24" y="229.84" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                             .=##%%%%@@@@@@@@%#***++++=---:.:::::....:::::-::--                     </text>
+  <text x="24" y="238.68" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                             :##%%%%%%%%%#####******+****+=-:..::.....:::::::::                     </text>
+  <text x="24" y="247.51" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                              #################**##*******++-:..:::....:-:::::.                     </text>
+  <text x="24" y="256.34" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                             -###%%%%%%@@@%%%###****#*****++=-::..:::.:.:::::::                     </text>
+  <text x="24" y="265.17" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                             +#%%@@@@@@@%%##########******++=-:...::......:::.:                     </text>
+  <text x="24" y="274.00" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                             =##%%%%%%%#***##%%%%#######****+=-:......:-=-::..:                     </text>
+  <text x="24" y="282.84" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                             =*****#**+*+=---==--=+**#*###***+=-::..:*%*+**:..                      </text>
+  <text x="24" y="291.67" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                              =-::-+#*-:::..::--====+***######+--::-*+=**=*#::                      </text>
+  <text x="24" y="300.50" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                              :.:--*@%+-:...:=+=---+*#########+-::=++-+#@##%-                       </text>
+  <text x="24" y="309.33" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                              =*++#@%#*++=--=+++**#%%%%%%####*=:::-*=-=+##*#:                       </text>
+  <text x="24" y="318.16" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                              *%%%@%%##*++#%%%%@@@%%%%%%##**++=-=+*%#+*####=                        </text>
+  <text x="24" y="327.00" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                              *%%%%%##%#*+*%@@@@@%%%%%###*++++=-+***+*###%#                         </text>
+  <text x="24" y="335.83" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                              %%*++=::-==-=#%%@%%######***+++===+++#%%%%%+.                         </text>
+  <text x="24" y="344.66" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                              @%%%**++++=*%%#%%%###******+++======+%%##=.                           </text>
+  <text x="24" y="353.49" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                              %%##*#####***+*###*********+++===-=+==++=.                            </text>
+  <text x="24" y="362.32" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                              +#**##*++=---::****#*****+++++==-==+++++-                             </text>
+  <text x="24" y="371.16" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                               #*-+#******+==++****++++==++===--==++++.                             </text>
+  <text x="24" y="379.99" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                               +#*%%%@%#=-=+**+**++=========--:-==+*+=                              </text>
+  <text x="24" y="388.82" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                *##*==--=+***+**++====------:::-=+***=                              </text>
+  <text x="24" y="397.65" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                 #%%%@@@@%%#****+==---::-:::.::-=****=                              </text>
+  <text x="24" y="406.48" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                 :%%%###**+**+=-:::::::--:..::-=+****=                              </text>
+  <text x="24" y="415.32" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                  =*++++=----:::::---::--:::-==++****=                              </text>
+  <text x="24" y="424.15" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                   :-:------::--------:::::-==+++****+.                             </text>
+  <text x="24" y="432.98" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                       .:=-==+==------::::---=+++****+-..                           </text>
+  <text x="24" y="441.81" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                       .:%#==--------::---===+******++*-...                         </text>
+  <text x="24" y="450.64" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                      ::.@%#+++++++========++******+++++::-:-                       </text>
+  <text x="24" y="459.48" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                    :-:..%@%#******++++++++*****+++++++=---:::::                    </text>
+  <text x="24" y="468.31" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                                  --:..:-%@%%###*****++++******+++**+++=--::------                  </text>
+  <text x="24" y="477.14" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                             --=++=:...#%#%%%%####**********+++++*****+------==-----:               </text>
+  <text x="24" y="485.97" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                        -+***+==+-:..:-@#**########********++++++*****+==-====---====--:            </text>
+  <text x="24" y="494.80" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                    -=+**+======::..-#*@%#***********+++++++==+**#####*-===+=-:-=========-:         </text>
+  <text x="24" y="503.64" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">                -=++++++=---=+-....:+%%%@@%*++***+++++++++===+***#####+=++=----=++===-=++====-      </text>
+  <text x="24" y="512.47" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">            -=++=++**+=====+*+:::.:**%%%@@@@%*++++++++++++==+****###%#=+++=--=+++++=+--=--======-   </text>
+  <text x="24" y="521.30" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">          +++*+=+**+====+****=::::*%%%%%@@@@@%%##***********####%%%%%#=+*+--=++*+++=+==========--==-</text>
+  <text x="24" y="530.13" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">        +#**=--+*#*=:-=+***=-:::-:#%%%%%@@@@@@%%%#############%%%%%#%+++*+=-=+**++++++=+=++++====-==</text>
+  <text x="24" y="538.96" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">      *%##*=-=+***=:::=*-.......-=#%%%%#@@@@@@@@@%%%%%%%%%%@@@@%%%#%%+++++==+***+++**+==++++++=++==+</text>
+  <text x="24" y="547.80" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">    +%%###=-=+*#*=-:-=**:.....-+-+###%%#@@@@@@@@@@@@@@@@@@%%##%%%*%#-.....:-=+********+=+++*+++**+++</text>
+  <text x="24" y="556.63" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">   %#%%#*+-=+*#*=-:-=**+---=:.=--+######%%@@@@@@%%%%%%@%%%#%%@@%*%%=:...........::----=-==++++******</text>
+  <text x="24" y="565.46" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs">  #%#%#*+=-=***+=-:-+#*=+**-::===*######*%@@@@@@@@@@@@%%%@@@@@%*%%=-:::..............::---=++*****#+</text>
+  <text x="24" y="574.29" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs"> :###%#+=-=***+=---+**++**=--=+==**##*##+%@@@@@@@@@@@@%%@@@@@#*%@+-----:..::-:-===::::--===++*+***#=</text>
+  <text x="24" y="583.12" class="mono ascii" xml:space="preserve" textLength="460.0" lengthAdjust="spacingAndGlyphs"> -*#*#*===+***=---+*#*+*+=+=+*+++*#***#%*%@@@@@@@@@@@%@@@@@@*#@@+-::===-::-====+*+--==+++==++++****:</text>
+</g>
+
+<!-- Profile info -->
+<text x="530.0" y="112.0" class="mono name" xml:space="preserve">sumit soni</text>
+<line x1="530.0" y1="123.0" x2="1096" y2="123.0" stroke="#30363d" stroke-width="1"/>
+<text x="530.0" y="150.0" class="mono label" xml:space="preserve">Role</text>
+<text x="646.0" y="150.0" class="mono value" xml:space="preserve">Full Stack Developer</text>
+<text x="530.0" y="171.5" class="mono label" xml:space="preserve">Edu</text>
+<text x="646.0" y="171.5" class="mono value" xml:space="preserve">B.Sc. Information Technology · Mumbai</text>
+<text x="530.0" y="193.0" class="mono label" xml:space="preserve">Focus</text>
+<text x="646.0" y="193.0" class="mono value" xml:space="preserve">Backend Engineering · Full Stack · AI</text>
+<text x="530.0" y="226.5" class="mono section" xml:space="preserve">~/stack</text>
+<text x="530.0" y="249.5" class="mono label" xml:space="preserve">Lang</text>
+<text x="646.0" y="249.5" class="mono value" xml:space="preserve">Python · JavaScript · SQL</text>
+<text x="530.0" y="271.0" class="mono label" xml:space="preserve">Backend</text>
+<text x="646.0" y="271.0" class="mono value" xml:space="preserve">Django · DRF · Flask · REST APIs</text>
+<text x="530.0" y="292.5" class="mono label" xml:space="preserve">Frontend</text>
+<text x="646.0" y="292.5" class="mono value" xml:space="preserve">React · Vite · Tailwind CSS</text>
+<text x="530.0" y="314.0" class="mono label" xml:space="preserve">Data</text>
+<text x="646.0" y="314.0" class="mono value" xml:space="preserve">PostgreSQL · MySQL · Redis</text>
+<text x="530.0" y="335.5" class="mono label" xml:space="preserve">Tools</text>
+<text x="646.0" y="335.5" class="mono value" xml:space="preserve">Docker · Git · GitHub · Vercel</text>
+<text x="530.0" y="369.0" class="mono section" xml:space="preserve">~/projects</text>
+<text x="530.0" y="392.0" class="mono label" xml:space="preserve">SecureMail</text>
+<text x="646.0" y="392.0" class="mono value-amber" xml:space="preserve">Privacy-first web + mobile mail platform</text>
+<text x="530.0" y="413.5" class="mono label" xml:space="preserve">CareConnect</text>
+<text x="646.0" y="413.5" class="mono value-amber" xml:space="preserve">Healthcare and wellness technology platform</text>
+<text x="530.0" y="435.0" class="mono label" xml:space="preserve">CryptoEvo</text>
+<text x="646.0" y="435.0" class="mono value-amber" xml:space="preserve">Interactive cryptography learning platform</text>
+<text x="530.0" y="468.5" class="mono section" xml:space="preserve">~/highlights</text>
+<text x="530.0" y="491.5" class="mono label" xml:space="preserve">Build</text>
+<text x="646.0" y="491.5" class="mono value" xml:space="preserve">Full-stack web and mobile product experiences</text>
+<text x="530.0" y="513.0" class="mono label" xml:space="preserve">Explore</text>
+<text x="646.0" y="513.0" class="mono value" xml:space="preserve">AI integrations · scalable APIs · open source</text>
+<text x="530.0" y="546.5" class="mono section" xml:space="preserve">~/reach</text>
+<text x="530.0" y="569.5" class="mono label" xml:space="preserve">GitHub</text>
+<text x="646.0" y="569.5" class="mono value-blue" xml:space="preserve">github.com/sumit90asa-coder</text>
+<text x="530.0" y="591.0" class="mono label" xml:space="preserve">LinkedIn</text>
+<text x="646.0" y="591.0" class="mono value-blue" xml:space="preserve">linkedin.com/in/sumit-soni-dev</text>
+
+<!-- Footer -->
+<line x1="1" y1="618" x2="1119" y2="618" stroke="#21262d" stroke-width="1"/>
+<text x="24" y="646" class="mono footer-text" xml:space="preserve"><tspan fill="#3fb950" font-weight="700">➜</tspan> <tspan fill="#58a6ff">~</tspan> open to internships / collaborations <tspan class="cursor">█</tspan></text>
+<text x="1096" y="646" text-anchor="end" class="mono footer-muted" xml:space="preserve">last updated 1 Jan 2027</text>
 </svg>
